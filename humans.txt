@@ -1,0 +1,11 @@
+/* TEAM */
+Studio: Big Moose AI
+Client: Mountain Garage Co. LLC, Steamboat Springs, CO
+
+/* SITE */
+Site: tireswappromo.mountaingarage.co
+Stack: Static HTML, Vercel
+Built with: Claude, coffee, and mountain air
+
+/* NOTE */
+The moose is loose.
